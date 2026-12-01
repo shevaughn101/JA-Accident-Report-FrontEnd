@@ -27,9 +27,9 @@
                         admin: "#8b5cf6"
                     },
                     fontFamily: {
-                        "headline": ["Public Sans"],
-                        "body": ["Public Sans"],
-                        "label": ["Atkinson Hyperlegible Next"]
+                        "headline": ["'Public Sans'", "Inter", "system-ui", "-apple-system", "BlinkMacSystemFont", "'Segoe UI'", "Roboto", "sans-serif"],
+                        "body": ["'Public Sans'", "Inter", "system-ui", "-apple-system", "BlinkMacSystemFont", "'Segoe UI'", "Roboto", "sans-serif"],
+                        "label": ["'Atkinson Hyperlegible Next'", "'Public Sans'", "system-ui", "-apple-system", "sans-serif"]
                     },
                     animation: {
                         'fade-in': 'fadeIn 0.5s ease-out'
@@ -114,12 +114,8 @@
                 <svg class="w-4 h-4 shrink-0" viewBox="0 0 24 24" fill="currentColor"><path d="M19 5v14H5V5h14m1.1-2H3.9c-.5 0-.9.4-.9.9v16.2c0 .4.4.9.9.9h16.2c.4 0 .9-.5.9-.9V3.9c0-.5-.5-.9-.9-.9zM11 7H7v2h4V7zm6 0h-4v2h4V7zm-6 4H7v2h4v-2zm6 0h-4v2h4v-2zm-6 4H7v2h4v-2zm6 0h-4v2h4v-2z"/></svg> Live Feed
             </a>
             <button id="change-pwd-btn" type="button"
-                class="text-slate-600 hover:text-admin transition-colors text-xs font-bold tracking-wider uppercase flex items-center gap-1.5 cursor-pointer">
+                class="text-slate-600 hover:text-admin transition-colors text-xs font-bold tracking-wider uppercase flex items-center gap-1.5 border-r border-slate-300 pr-4 cursor-pointer">
                 <svg class="w-4 h-4 shrink-0" viewBox="0 0 24 24" fill="currentColor"><path d="M12.65 10C11.83 7.67 9.61 6 7 6c-3.31 0-6 2.69-6 6s2.69 6 6 6c2.61 0 4.83-1.67 5.65-4H17v4h4v-4h2v-4H12.65zM7 14c-1.1 0-2-.9-2-2s.9-2 2-2 2 .9 2 2-.9 2-2 2z"/></svg> Change Password
-            </button>
-            <button type="button" onclick="window.triggerDemoReset()" title="Reset presentation state after testing"
-                class="text-blue-600 hover:text-blue-800 transition-colors text-xs font-bold tracking-wider uppercase flex items-center gap-1.5 border-r border-slate-300 pr-4 cursor-pointer">
-                <svg class="w-4 h-4 shrink-0" viewBox="0 0 24 24" fill="currentColor"><path d="M17.65 6.35A7.958 7.958 0 0012 4c-4.42 0-7.99 3.58-7.99 8s3.57 8 7.99 8c3.73 0 6.84-2.55 7.73-6h-2.08A5.99 5.99 0 0112 18c-3.31 0-6-2.69-6-6s2.69-6 6-6c1.66 0 3.14.69 4.22 1.78L13 11h7V4l-2.35 2.35z"/></svg> Reset Demo
             </button>
             <button id="logout-btn"
                 class="text-slate-500 hover:text-red-500 transition-colors text-xs font-bold tracking-wider uppercase flex items-center gap-1.5 cursor-pointer">
@@ -168,9 +164,6 @@
             </a>
             <button id="drawer-change-pwd-btn" type="button" class="p-3.5 rounded-xl bg-amber-50 text-amber-900 font-bold text-base flex items-center gap-3 border border-amber-200 cursor-pointer w-full text-left">
                 <svg class="w-6 h-6 shrink-0 text-amber-600" viewBox="0 0 24 24" fill="currentColor"><path d="M12.65 10C11.83 7.67 9.61 6 7 6c-3.31 0-6 2.69-6 6s2.69 6 6 6c2.61 0 4.83-1.67 5.65-4H17v4h4v-4h2v-4H12.65zM7 14c-1.1 0-2-.9-2-2s.9-2 2-2 2 .9 2 2-.9 2-2 2z"/></svg> Change Password
-            </button>
-            <button type="button" onclick="document.getElementById('admin-mobile-menu')?.classList.add('hidden'); window.triggerDemoReset();" class="p-3.5 rounded-xl bg-blue-50 text-blue-900 font-bold text-base flex items-center gap-3 border border-blue-200 cursor-pointer w-full text-left">
-                <svg class="w-6 h-6 shrink-0 text-blue-600" viewBox="0 0 24 24" fill="currentColor"><path d="M17.65 6.35A7.958 7.958 0 0012 4c-4.42 0-7.99 3.58-7.99 8s3.57 8 7.99 8c3.73 0 6.84-2.55 7.73-6h-2.08A5.99 5.99 0 0112 18c-3.31 0-6-2.69-6-6s2.69-6 6-6c1.66 0 3.14.69 4.22 1.78L13 11h7V4l-2.35 2.35z"/></svg> Reset Presentation View
             </button>
             <button id="mobile-logout-btn" class="mt-4 p-3.5 rounded-xl text-red-600 bg-red-50 font-bold text-base flex items-center justify-center gap-2 border border-red-200 cursor-pointer">
                 <svg class="w-5 h-5 shrink-0 text-red-600" viewBox="0 0 24 24" fill="currentColor"><path d="M17 7l-1.41 1.41L18.17 11H8v2h10.17l-2.58 2.58L17 17l5-5zM4 5h8V3H4c-1.1 0-2 .9-2 2v14c0 1.1.9 2 2 2h8v-2H4V5z"/></svg> Logout
@@ -335,71 +328,10 @@
         </section>
     </main>
 
-    <!-- Floating Classroom Demo Reset Pill Button -->
-    <div class="fixed bottom-4 right-4 z-40">
-        <button onclick="window.triggerDemoReset()" type="button" class="bg-slate-900/90 hover:bg-slate-900 text-white text-xs font-bold px-3.5 py-2.5 rounded-full shadow-2xl border border-slate-700/60 flex items-center gap-2 backdrop-blur-md transition-all hover:scale-105 active:scale-95 cursor-pointer group" title="Reset website view and clean test artifacts after ZAP testing">
-            <svg class="w-4 h-4 text-gold shrink-0 group-hover:rotate-180 transition-transform duration-500" viewBox="0 0 24 24" fill="currentColor">
-                <path d="M17.65 6.35A7.958 7.958 0 0012 4c-4.42 0-7.99 3.58-7.99 8s3.57 8 7.99 8c3.73 0 6.84-2.55 7.73-6h-2.08A5.99 5.99 0 0112 18c-3.31 0-6-2.69-6-6s2.69-6 6-6c1.66 0 3.14.69 4.22 1.78L13 11h7V4l-2.35 2.35z"/>
-            </svg>
-            <span>Reset Demo</span>
-        </button>
-    </div>
-
     <script type="module">
         import { auth, apiFetch, signOut } from './firebase-config.js';
 
-        // --- Classroom Presentation Demo Reset Handler ---
-        window.triggerDemoReset = async function() {
-            // 1. Clear any form inputs and error messages on page
-            document.getElementById('create-officer-form')?.reset();
-            const statusMsg = document.getElementById('status-msg');
-            if (statusMsg) {
-                statusMsg.classList.add('hidden');
-                statusMsg.textContent = '';
-            }
-            document.querySelectorAll('.bg-red-50, .border-red-200, .text-red-700').forEach(el => {
-                if (el.id !== 'pwd-modal-status') el.classList.add('hidden');
-            });
-
-            // 2. Call backend clean-fuzz endpoint
-            try {
-                await fetch('https://ja-accident-report-backend.onrender.com/api/demo/clean-fuzz', { method: 'POST' }).catch(() => {});
-            } catch(e) {}
-
-            // 3. Reload active officers and notify presenter
-            if (window.retryLoadOfficers) {
-                window.retryLoadOfficers();
-            }
-            
-            // Show a clean green confirmation
-            if (statusMsg) {
-                statusMsg.className = "mb-6 px-4 py-3 rounded-lg text-sm font-label text-center border bg-emerald-50 border-emerald-200 text-emerald-800 block animate-fade-in";
-                statusMsg.innerHTML = "<strong>✓ Presentation View Restored:</strong> All attack fuzz artifacts and error traces cleared.";
-                statusMsg.classList.remove('hidden');
-                setTimeout(() => { statusMsg.classList.add('hidden'); }, 4000);
-            }
-        };
-
-        // --- Mobile Menu Drawer Toggle (Immediate Top-Level Binding) ---
-        const adminMobileMenuBtn = document.getElementById('admin-mobile-menu-btn');
-        const adminMobileMenu = document.getElementById('admin-mobile-menu');
-        const adminMobileCloseBtn = document.getElementById('admin-mobile-close-btn');
         const mobileLogoutBtn = document.getElementById('mobile-logout-btn');
-
-        if (adminMobileMenuBtn && adminMobileMenu) {
-            adminMobileMenuBtn.addEventListener('click', (e) => {
-                e.preventDefault();
-                e.stopPropagation();
-                adminMobileMenu.classList.toggle('hidden');
-            });
-        }
-        if (adminMobileCloseBtn && adminMobileMenu) {
-            adminMobileCloseBtn.addEventListener('click', (e) => {
-                e.preventDefault();
-                e.stopPropagation();
-                adminMobileMenu.classList.add('hidden');
-            });
-        }
         if (mobileLogoutBtn) {
             mobileLogoutBtn.addEventListener('click', () => {
                 signOut(auth).then(() => { window.location.href = 'login.html'; });

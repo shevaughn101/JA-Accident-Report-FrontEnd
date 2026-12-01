@@ -30,9 +30,9 @@
                         amber: "#f59e0b"
                     },
                     fontFamily: {
-                        "headline": ["Public Sans"],
-                        "body": ["Public Sans"],
-                        "label": ["Atkinson Hyperlegible Next"]
+                        "headline": ["'Public Sans'", "Inter", "system-ui", "-apple-system", "BlinkMacSystemFont", "'Segoe UI'", "Roboto", "sans-serif"],
+                        "body": ["'Public Sans'", "Inter", "system-ui", "-apple-system", "BlinkMacSystemFont", "'Segoe UI'", "Roboto", "sans-serif"],
+                        "label": ["'Atkinson Hyperlegible Next'", "'Public Sans'", "system-ui", "-apple-system", "sans-serif"]
                     },
                     animation: {
                         'fade-in': 'fadeIn 0.4s ease-out'
@@ -93,7 +93,7 @@
         <div class="flex items-center gap-3 sm:gap-8 min-w-0">
             <div class="flex items-center gap-2 sm:gap-3 min-w-0 cursor-pointer" onclick="window.location.href='civilian_dashboard.html'">
                 <div class="w-8 h-8 sm:w-9 sm:h-9 rounded-full dyn-bg-light dyn-text flex items-center justify-center border dyn-border shadow-sm shrink-0 transition-colors duration-500">
-                    <span class="material-symbols-outlined material-icons text-[20px] sm:text-[22px]">health_and_safety</span>
+                    <svg class="w-5 h-5 sm:text-[22px] shrink-0" viewBox="0 0 24 24" fill="currentColor"><path d="M10.5 13H8v-3h2.5V7.5h3V10H16v3h-2.5v2.5h-3V13zM12 2L4 5v6.09c0 5.05 3.41 9.76 8 10.91 4.59-1.15 8-5.86 8-10.91V5l-8-3z"/></svg>
                 </div>
                 <span class="font-headline font-bold text-base sm:text-lg text-slate-900 tracking-wide truncate" id="header-title">JA Insurance Portal</span>
             </div>
@@ -101,15 +101,15 @@
             <nav class="hidden lg:flex gap-6 items-center">
                 <a href="civilian_dashboard.html"
                     class="text-slate-600 hover:text-emerald font-label font-bold text-xs uppercase tracking-wider flex items-center gap-1 transition-colors">
-                    <span class="material-symbols-outlined material-icons text-[18px]">home</span> Dashboard
+                    <svg class="w-[18px] h-[18px] shrink-0" viewBox="0 0 24 24" fill="currentColor"><path d="M10 20v-6h4v6h5v-8h3L12 3 2 12h3v8z"/></svg> Dashboard
                 </a>
                 <a href="insurance_portal.html"
                     class="dyn-text font-label font-bold text-xs uppercase tracking-wider flex items-center gap-1 transition-colors border-b-2 dyn-border pb-1">
-                    <span class="material-symbols-outlined material-icons text-[18px]">health_and_safety</span> Insurance
+                    <svg class="w-[18px] h-[18px] shrink-0" viewBox="0 0 24 24" fill="currentColor"><path d="M10.5 13H8v-3h2.5V7.5h3V10H16v3h-2.5v2.5h-3V13zM12 2L4 5v6.09c0 5.05 3.41 9.76 8 10.91 4.59-1.15 8-5.86 8-10.91V5l-8-3z"/></svg> Insurance
                 </a>
                 <a id="admin-console-nav-link" href="insurance_admin.html"
                     class="hidden text-slate-600 hover:text-blue-600 font-label font-bold text-xs uppercase tracking-wider flex items-center gap-1 transition-colors">
-                    <span class="material-symbols-outlined material-icons text-[18px]">admin_panel_settings</span> Agent Console
+                    <svg class="w-[18px] h-[18px] shrink-0" viewBox="0 0 24 24" fill="currentColor"><path d="M17 11c.34 0 .67.04 1 .09V6.27L10.5 3 3 6.27v4.91c0 4.54 3.2 8.79 7.5 9.82.55-.13 1.08-.32 1.6-.55-.69-.98-1.1-2.17-1.1-3.45 0-3.31 2.69-6 6-6zM17 13c-2.21 0-4 1.79-4 4s1.79 4 4 4 4-1.79 4-4-1.79-4-4-4zm0 1.38c.62 0 1.12.51 1.12 1.12s-.51 1.12-1.12 1.12-1.12-.51-1.12-1.12.5-1.12 1.12-1.12zm0 5.37c-.93 0-1.74-.46-2.24-1.17.05-.72 1.51-1.08 2.24-1.08s2.19.36 2.24 1.08c-.5.71-1.31 1.17-2.24 1.17z"/></svg> Agent Console
                 </a>
             </nav>
         </div>
@@ -117,10 +117,10 @@
         <div class="flex items-center gap-3">
             <button id="logout-btn"
                 class="hidden lg:flex text-slate-500 hover:text-red-500 transition-colors text-xs font-bold tracking-wider uppercase items-center gap-1 cursor-pointer">
-                Logout <span class="material-symbols-outlined material-icons text-[18px]">logout</span>
+                Logout <svg class="w-[18px] h-[18px] shrink-0" viewBox="0 0 24 24" fill="currentColor"><path d="M17 7l-1.41 1.41L18.17 11H8v2h10.17l-2.58 2.58L17 17l5-5zM4 5h8V3H4c-1.1 0-2 .9-2 2v14c0 1.1.9 2 2 2h8v-2H4V5z"/></svg>
             </button>
             <button id="portal-mobile-menu-btn" class="lg:hidden p-2 rounded-lg text-slate-700 hover:bg-slate-100 transition-colors flex items-center justify-center cursor-pointer">
-                <span class="material-symbols-outlined material-icons text-2xl">menu</span>
+                <svg class="w-6 h-6 shrink-0" viewBox="0 0 24 24" fill="currentColor"><path d="M3 18h18v-2H3v2zm0-5h18v-2H3v2zm0-7v2h18V6H3z"/></svg>
             </button>
         </div>
     </header>
@@ -130,21 +130,21 @@
         <div class="flex justify-between items-center pb-4 border-b border-slate-200 mb-6">
             <span class="font-headline font-bold text-lg text-slate-900">Navigation</span>
             <button id="portal-mobile-close-btn" class="p-2 text-slate-500 hover:text-slate-900">
-                <span class="material-symbols-outlined material-icons text-2xl">close</span>
+                <svg class="w-6 h-6 shrink-0" viewBox="0 0 24 24" fill="currentColor"><path d="M19 6.41L17.59 5 12 10.59 6.41 5 5 6.41 10.59 12 5 17.59 6.41 19 12 13.41 17.59 19 19 17.59 13.41 12z"/></svg>
             </button>
         </div>
         <nav class="flex flex-col gap-4">
             <a href="civilian_dashboard.html" class="p-3.5 rounded-xl bg-slate-100 text-slate-800 font-bold text-base flex items-center gap-3 border border-slate-200">
-                <span class="material-symbols-outlined material-icons text-2xl">home</span> Home Dashboard
+                <svg class="w-6 h-6 shrink-0" viewBox="0 0 24 24" fill="currentColor"><path d="M10 20v-6h4v6h5v-8h3L12 3 2 12h3v8z"/></svg> Home Dashboard
             </a>
             <a href="insurance_portal.html" class="p-3.5 rounded-xl bg-emerald-50 text-emerald-800 font-bold text-base flex items-center gap-3 border border-emerald-200">
-                <span class="material-symbols-outlined material-icons text-2xl">health_and_safety</span> Insurance Portal (Current)
+                <svg class="w-6 h-6 shrink-0" viewBox="0 0 24 24" fill="currentColor"><path d="M10.5 13H8v-3h2.5V7.5h3V10H16v3h-2.5v2.5h-3V13zM12 2L4 5v6.09c0 5.05 3.41 9.76 8 10.91 4.59-1.15 8-5.86 8-10.91V5l-8-3z"/></svg> Insurance Portal (Current)
             </a>
             <a id="portal-mobile-admin-link" href="insurance_admin.html" class="hidden p-3.5 rounded-xl bg-blue-50 text-blue-800 font-bold text-base flex items-center gap-3 border border-blue-200">
-                <span class="material-symbols-outlined material-icons text-2xl">admin_panel_settings</span> Insurance Management Console
+                <svg class="w-6 h-6 shrink-0" viewBox="0 0 24 24" fill="currentColor"><path d="M17 11c.34 0 .67.04 1 .09V6.27L10.5 3 3 6.27v4.91c0 4.54 3.2 8.79 7.5 9.82.55-.13 1.08-.32 1.6-.55-.69-.98-1.1-2.17-1.1-3.45 0-3.31 2.69-6 6-6zM17 13c-2.21 0-4 1.79-4 4s1.79 4 4 4 4-1.79 4-4-1.79-4-4-4zm0 1.38c.62 0 1.12.51 1.12 1.12s-.51 1.12-1.12 1.12-1.12-.51-1.12-1.12.5-1.12 1.12-1.12zm0 5.37c-.93 0-1.74-.46-2.24-1.17.05-.72 1.51-1.08 2.24-1.08s2.19.36 2.24 1.08c-.5.71-1.31 1.17-2.24 1.17z"/></svg> Insurance Management Console
             </a>
             <button id="portal-mobile-logout-btn" class="mt-4 p-3.5 rounded-xl text-red-600 bg-red-50 font-bold text-base flex items-center justify-center gap-2 border border-red-200">
-                <span class="material-symbols-outlined material-icons text-xl">logout</span> Logout
+                <svg class="w-5 h-5 shrink-0" viewBox="0 0 24 24" fill="currentColor"><path d="M17 7l-1.41 1.41L18.17 11H8v2h10.17l-2.58 2.58L17 17l5-5zM4 5h8V3H4c-1.1 0-2 .9-2 2v14c0 1.1.9 2 2 2h8v-2H4V5z"/></svg> Logout
             </button>
         </nav>
     </div>
@@ -154,14 +154,14 @@
         <!-- Admin Notice Banner (When Agent is previewing) -->
         <div id="admin-banner" class="hidden mb-6 p-4 rounded-xl bg-blue-50 border border-blue-200 text-blue-900 flex flex-col sm:flex-row items-start sm:items-center justify-between gap-3 shadow-sm">
             <div class="flex items-center gap-3">
-                <span class="material-symbols-outlined material-icons text-blue-600 text-2xl">admin_panel_settings</span>
+                <svg class="w-6 h-6 text-blue-600 shrink-0" viewBox="0 0 24 24" fill="currentColor"><path d="M17 11c.34 0 .67.04 1 .09V6.27L10.5 3 3 6.27v4.91c0 4.54 3.2 8.79 7.5 9.82.55-.13 1.08-.32 1.6-.55-.69-.98-1.1-2.17-1.1-3.45 0-3.31 2.69-6 6-6zM17 13c-2.21 0-4 1.79-4 4s1.79 4 4 4 4-1.79 4-4-1.79-4-4-4zm0 1.38c.62 0 1.12.51 1.12 1.12s-.51 1.12-1.12 1.12-1.12-.51-1.12-1.12.5-1.12 1.12-1.12zm0 5.37c-.93 0-1.74-.46-2.24-1.17.05-.72 1.51-1.08 2.24-1.08s2.19.36 2.24 1.08c-.5.71-1.31 1.17-2.24 1.17z"/></svg>
                 <div>
                     <p class="font-bold text-sm" id="admin-banner-title">Insurance Agent Session Active</p>
                     <p class="text-xs text-blue-700" id="admin-banner-subtitle">Scoped strictly to personal policies. Competitor portals and mock data are restricted.</p>
                 </div>
             </div>
             <a href="insurance_admin.html" class="px-4 py-2 bg-blue-600 hover:bg-blue-700 text-white font-bold text-xs uppercase tracking-wider rounded-lg transition-colors shadow-sm flex items-center gap-1 shrink-0">
-                Open Console <span class="material-symbols-outlined material-icons text-sm">arrow_forward</span>
+                Open Console <svg class="w-4 h-4 shrink-0" viewBox="0 0 24 24" fill="currentColor"><path d="M12 4l-1.41 1.41L16.17 11H4v2h12.17l-5.58 5.59L12 20l8-8z"/></svg>
             </a>
         </div>
 
@@ -169,7 +169,7 @@
         <div id="agent-boundary-state" class="hidden max-w-xl mx-auto my-12 animate-fade-in">
             <div class="bg-white rounded-2xl p-8 border border-blue-200 shadow-xl text-center">
                 <div class="w-16 h-16 rounded-full bg-blue-100 text-blue-700 flex items-center justify-center mx-auto mb-4 border border-blue-200 shadow-sm">
-                    <span class="material-symbols-outlined material-icons text-3xl">shield_person</span>
+                    <svg class="w-8 h-8 shrink-0" viewBox="0 0 24 24" fill="currentColor"><path d="M12 2L4 5v6.09c0 5.05 3.41 9.76 8 10.91 4.59-1.15 8-5.86 8-10.91V5l-8-3zm0 5c1.1 0 2 .9 2 2s-.9 2-2 2-2-.9-2-2 .9-2 2-2zm4 8.23c-1.08.99-2.46 1.65-4 1.77-1.54-.12-2.92-.78-4-1.77v-.23c0-1.33 2.67-2 4-2s4 .67 4 2v.23z"/></svg>
                 </div>
                 <div class="inline-block px-3 py-1 rounded-full text-xs font-bold bg-blue-100 text-blue-800 uppercase tracking-wider mb-3" id="agent-boundary-badge">
                     Agent Portal Scoped
@@ -180,10 +180,10 @@
                 </p>
                 <div class="flex flex-col sm:flex-row gap-3 justify-center">
                     <a href="insurance_admin.html" id="agent-boundary-btn" class="px-6 py-3 bg-blue-600 hover:bg-blue-700 text-white font-bold text-xs uppercase tracking-wider rounded-xl transition-colors shadow-md flex items-center justify-center gap-2">
-                        <span class="material-symbols-outlined material-icons text-sm">health_and_safety</span> Open Agent Console
+                        <svg class="w-4 h-4 shrink-0" viewBox="0 0 24 24" fill="currentColor"><path d="M10.5 13H8v-3h2.5V7.5h3V10H16v3h-2.5v2.5h-3V13zM12 2L4 5v6.09c0 5.05 3.41 9.76 8 10.91 4.59-1.15 8-5.86 8-10.91V5l-8-3z"/></svg> Open Agent Console
                     </a>
                     <a href="civilian_dashboard.html" class="px-6 py-3 border border-slate-200 hover:bg-slate-50 text-slate-700 font-bold text-xs uppercase tracking-wider rounded-xl transition-colors flex items-center justify-center gap-2">
-                        <span class="material-symbols-outlined material-icons text-sm">home</span> Civilian Dashboard
+                        <svg class="w-4 h-4 shrink-0" viewBox="0 0 24 24" fill="currentColor"><path d="M10 20v-6h4v6h5v-8h3L12 3 2 12h3v8z"/></svg> Civilian Dashboard
                     </a>
                 </div>
             </div>
@@ -193,7 +193,7 @@
         <div id="login-state" class="hidden max-w-md mx-auto my-12 animate-fade-in">
             <div class="bg-white rounded-2xl p-8 border border-slate-100 shadow-xl text-center">
                 <div class="w-16 h-16 rounded-full dyn-bg-light dyn-text flex items-center justify-center mx-auto mb-4 border dyn-border shadow-sm">
-                    <span class="material-symbols-outlined material-icons text-3xl">verified_user</span>
+                    <svg class="w-8 h-8 shrink-0" viewBox="0 0 24 24" fill="currentColor"><path d="M12 1L3 5v6c0 5.55 3.84 10.74 9 12 5.16-1.26 9-6.45 9-12V5l-9-4zm-2 16l-4-4 1.41-1.41L10 14.17l6.59-6.59L18 9l-8 8z"/></svg>
                 </div>
                 <h2 class="font-headline text-2xl font-bold text-slate-900 mb-2">Policyholder Access</h2>
                 <p class="text-slate-600 text-sm mb-6">Enter your registered Policy Number to access your billing details, claims progress, and secure agent chat.</p>
@@ -205,7 +205,7 @@
                     </div>
                     <button type="submit" id="access-btn" class="w-full dyn-bg dyn-hover text-white py-3.5 rounded-xl font-bold transition-all shadow-md flex justify-center items-center gap-2 cursor-pointer">
                         <span>Access Policy Dashboard</span>
-                        <span class="material-symbols-outlined material-icons text-sm">arrow_forward</span>
+                        <svg class="w-4 h-4 shrink-0" viewBox="0 0 24 24" fill="currentColor"><path d="M12 4l-1.41 1.41L16.17 11H4v2h12.17l-5.58 5.59L12 20l8-8z"/></svg>
                     </button>
                     <div id="login-error" class="hidden p-3 rounded-lg bg-red-50 text-red-600 text-xs font-bold border border-red-200 text-center">
                         Policy not found in the official registry. Please verify with your insurance provider.
@@ -224,12 +224,12 @@
             <!-- Top Dashboard Bar -->
             <div class="flex flex-col sm:flex-row justify-between items-start sm:items-center gap-4 mb-8">
                 <div class="flex items-center gap-4">
-                    <span class="material-symbols-outlined material-icons text-4xl dyn-text dyn-bg-light p-3 rounded-2xl border dyn-border transition-colors duration-500 shadow-sm">health_and_safety</span>
+                    <svg class="w-9 h-9 dyn-text dyn-bg-light p-3 rounded-2xl border dyn-border transition-colors duration-500 shadow-sm shrink-0" viewBox="0 0 24 24" fill="currentColor"><path d="M10.5 13H8v-3h2.5V7.5h3V10H16v3h-2.5v2.5h-3V13zM12 2L4 5v6.09c0 5.05 3.41 9.76 8 10.91 4.59-1.15 8-5.86 8-10.91V5l-8-3z"/></svg>
                     <div>
                         <div class="flex items-center gap-2.5">
                             <h1 class="font-headline text-2xl sm:text-3xl font-bold text-slate-900 mb-1" id="dash-company-name">-</h1>
                             <div id="locked-policy-pill" class="inline-flex items-center gap-1.5 px-3 py-1 rounded-full text-xs font-bold bg-emerald-100 text-emerald-800 border border-emerald-300 shadow-sm">
-                                <span class="material-symbols-outlined material-icons text-[15px] text-emerald-600">lock</span> Official Policy: <strong class="font-mono text-slate-900" id="pill-policy-num">-</strong> (Locked)
+                                <svg class="w-5 h-5 text-[15px] text-emerald-600 shrink-0" viewBox="0 0 24 24" fill="currentColor"><path d="M18 8h-1V6c0-2.76-2.24-5-5-5S7 3.24 7 6v2H6c-1.1 0-2 .9-2 2v10c0 1.1.9 2 2 2h12c1.1 0 2-.9 2-2V10c0-1.1-.9-2-2-2zm-6 9c-1.1 0-2-.9-2-2s.9-2 2-2 2 .9 2 2-.9 2-2 2zm3.1-9H8.9V6c0-1.71 1.39-3.1 3.1-3.1 1.71 0 3.1 1.39 3.1 3.1v2z"/></svg> Official Policy: <strong class="font-mono text-slate-900" id="pill-policy-num">-</strong> (Locked)
                             </div>
                         </div>
                         <p class="text-slate-600 text-xs sm:text-sm font-label tracking-wide">Manage your policy, track real-time claim progression, and message your adjuster.</p>
@@ -237,7 +237,7 @@
                 </div>
                 <!-- Policy Switcher (Only visible if user owns multiple personal policies) -->
                 <button type="button" id="switch-policy-btn" class="hidden px-3.5 py-2 rounded-lg border border-slate-300 hover:bg-slate-100 text-xs font-bold text-slate-700 flex items-center gap-1.5 transition-colors shadow-sm cursor-pointer">
-                    <span class="material-symbols-outlined material-icons text-sm">swap_horiz</span> Switch Policy
+                    <svg class="w-4 h-4 shrink-0" viewBox="0 0 24 24" fill="currentColor"><path d="M6.99 11L3 15l3.99 4v-3H14v-2H6.99v-3zM21 9l-3.99-4v3H10v2h7.01v3L21 9z"/></svg> Switch Policy
                 </button>
             </div>
 
@@ -249,11 +249,11 @@
                     <!-- Premium Active Policy Card -->
                     <div class="dyn-bg rounded-2xl p-6 text-white shadow-xl relative overflow-hidden transition-colors duration-500">
                         <div class="absolute top-0 right-0 p-4 opacity-15">
-                            <span class="material-symbols-outlined material-icons text-[110px]">verified_user</span>
+                            <svg class="w-5 h-5 text-[110px] shrink-0" viewBox="0 0 24 24" fill="currentColor"><path d="M12 1L3 5v6c0 5.55 3.84 10.74 9 12 5.16-1.26 9-6.45 9-12V5l-9-4zm-2 16l-4-4 1.41-1.41L10 14.17l6.59-6.59L18 9l-8 8z"/></svg>
                         </div>
                         <div class="relative z-10">
                             <span id="card-active-pill" class="px-3 py-1 bg-white/20 border border-white/30 rounded-full text-[11px] font-bold uppercase tracking-wider mb-4 inline-block shadow-sm">
-                                <span class="material-symbols-outlined material-icons text-[13px] text-emerald-300 inline-block align-middle mr-1">lock</span> Verified Active Policy
+                                <svg class="w-5 h-5 text-[13px] text-emerald-300 inline-block align-middle mr-1 shrink-0" viewBox="0 0 24 24" fill="currentColor"><path d="M18 8h-1V6c0-2.76-2.24-5-5-5S7 3.24 7 6v2H6c-1.1 0-2 .9-2 2v10c0 1.1.9 2 2 2h12c1.1 0 2-.9 2-2V10c0-1.1-.9-2-2-2zm-6 9c-1.1 0-2-.9-2-2s.9-2 2-2 2 .9 2 2-.9 2-2 2zm3.1-9H8.9V6c0-1.71 1.39-3.1 3.1-3.1 1.71 0 3.1 1.39 3.1 3.1v2z"/></svg> Verified Active Policy
                             </span>
 
                             <h3 class="text-xl sm:text-2xl font-bold mb-0.5 tracking-tight" id="card-company-name">-</h3>
@@ -265,7 +265,7 @@
                                     $0.00 <span class="text-sm font-normal text-white/70">JMD</span>
                                 </p>
                                 <p class="text-xs sm:text-sm font-bold mt-2 text-white flex items-center gap-1.5">
-                                    <span class="material-symbols-outlined material-icons text-[16px]">calendar_today</span>
+                                    <svg class="w-4 h-4 shrink-0" viewBox="0 0 24 24" fill="currentColor"><path d="M20 3h-1V1h-2v2H7V1H5v2H4c-1.1 0-2 .9-2 2v16c0 1.1.9 2 2 2h16c1.1 0 2-.9 2-2V5c0-1.1-.9-2-2-2zm0 18H4V8h16v13z"/></svg>
                                     <span>Due: <span id="card-date">-</span></span>
                                 </p>
                             </div>
@@ -275,7 +275,7 @@
                     <!-- Manual Bank Transfer Info Card -->
                     <div class="bg-white rounded-2xl p-6 border border-slate-100 shadow-md">
                         <h2 class="font-bold text-base text-slate-900 mb-2 flex items-center gap-2">
-                            <span class="material-symbols-outlined material-icons dyn-text">account_balance</span> Manual Bank Transfer
+                            <svg class="w-5 h-5 dyn-text shrink-0" viewBox="0 0 24 24" fill="currentColor"><path d="M4 10v7h3v-7H4zm6 0v7h3v-7h-3zM2 22h19v-3H2v3zm14-12v7h3v-7h-3zm-4.5-9L2 6v2h19V6l-9.5-5z"/></svg> Manual Bank Transfer
                         </h2>
                         <p class="text-xs text-slate-500 mb-4 leading-relaxed">
                             Pay your premiums directly via your bank's mobile app. Please include your <strong class="text-slate-700">Policy Number</strong> in the transfer remarks.
@@ -310,7 +310,7 @@
                     <div class="bg-white rounded-2xl p-6 border border-slate-100 shadow-md">
                         <div class="flex items-center justify-between mb-2">
                             <h2 class="font-bold text-base text-slate-900 flex items-center gap-2">
-                                <span class="material-symbols-outlined material-icons dyn-text">receipt_long</span> Upload Payment Receipt
+                                <svg class="w-5 h-5 dyn-text shrink-0" viewBox="0 0 24 24" fill="currentColor"><path d="M19.5 3.5L18 2l-1.5 1.5L15 2l-1.5 1.5L12 2l-1.5 1.5L9 2 7.5 3.5 6 2v14H3v3c0 1.66 1.34 3 3 3h12c1.66 0 3-1.34 3-3V2l-1.5 1.5zM19 19c0 .55-.45 1-1 1s-1-.45-1-1v-3H8V5h11v14zM9 7h6v2H9V7zm7 0h2v2h-2V7zm-7 3h6v2H9v-2zm7 0h2v2h-2v-2z"/></svg> Upload Payment Receipt
                             </h2>
                             <span id="receipt-status-badge" class="hidden px-2.5 py-0.5 rounded-full text-[10px] font-bold tracking-wide uppercase"></span>
                         </div>
@@ -324,7 +324,7 @@
                                 <div id="receipt-dropzone" class="border-2 border-dashed border-slate-300 rounded-xl p-4 text-center cursor-pointer hover:border-blue-500 transition-colors bg-slate-50 relative">
                                     <input type="file" id="receipt-file-input" accept="image/*,.pdf" class="absolute inset-0 opacity-0 cursor-pointer" required />
                                     <div id="receipt-prompt" class="space-y-1">
-                                        <span class="material-symbols-outlined material-icons text-3xl text-slate-400">add_a_photo</span>
+                                        <svg class="w-8 h-8 text-slate-400 shrink-0" viewBox="0 0 24 24" fill="currentColor"><path d="M3 4V1h2v3h3v2H5v3H3V6H0V4h3zm3 6V7h3V4h7l1.83 2H21c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H5c-1.1 0-2-.9-2-2V10h3zm7 9c2.76 0 5-2.24 5-5s-2.24-5-5-5-5 2.24-5 5 2.24 5 5 5zm-3.2-5c0 1.77 1.43 3.2 3.2 3.2s3.2-1.43 3.2-3.2-1.43-3.2-3.2-3.2-3.2 1.43-3.2 3.2z"/></svg>
                                         <p class="text-xs font-bold text-slate-700">Tap to take photo or choose image</p>
                                         <p class="text-[10px] text-slate-400">PNG, JPG, PDF up to 10MB</p>
                                     </div>
@@ -349,7 +349,7 @@
                             <div id="receipt-feedback" class="hidden p-3 rounded-lg text-xs font-medium"></div>
 
                             <button type="submit" id="submit-receipt-btn" class="w-full py-2.5 px-4 rounded-xl font-bold text-xs uppercase tracking-wider text-white dyn-bg hover:opacity-95 transition-all shadow-md flex items-center justify-center gap-2 cursor-pointer">
-                                <span class="material-symbols-outlined material-icons text-[18px]">cloud_upload</span> Submit Receipt For Verification
+                                <svg class="w-[18px] h-[18px] shrink-0" viewBox="0 0 24 24" fill="currentColor"><path d="M19.35 10.04C18.67 6.59 15.64 4 12 4 9.11 4 6.6 5.64 5.35 8.04 2.34 8.36 0 10.91 0 14c0 3.31 2.69 6 6 6h13c2.76 0 5-2.24 5-5 0-2.64-2.05-4.78-4.65-4.96zM14 13v4h-4v-4H7l5-5 5 5h-3z"/></svg> Submit Receipt For Verification
                             </button>
                         </form>
                     </div>
@@ -358,7 +358,7 @@
                     <div class="bg-white rounded-2xl p-6 border border-slate-100 shadow-md">
                         <div class="flex items-center justify-between mb-3">
                             <h2 class="font-bold text-base text-slate-900 flex items-center gap-2">
-                                <span class="material-symbols-outlined material-icons dyn-text">history_edu</span> Verified Payment History
+                                <svg class="w-5 h-5 dyn-text shrink-0" viewBox="0 0 24 24" fill="currentColor"><path d="M9 4v1.38c-.83-.33-1.72-.5-2.61-.5-1.79 0-3.58.68-4.95 2.05l3.33 3.33h1.11v1.11c.86.86 1.98 1.31 3.11 1.36V15H6v3c0 1.1.9 2 2 2h10c1.66 0 3-1.34 3-3V4H9zm-1.11 6.41V8.26H5.61L4.57 7.22a5.07 5.07 0 0 1 1.82-.34c1.34 0 2.59.52 3.54 1.46l1.41 1.41-.2.2a2.7 2.7 0 0 1-1.92.8c-.47 0-.93-.12-1.33-.34zM19 17c0 .55-.45 1-1 1s-1-.45-1-1v-2h-6v-2.59c.57-.23 1.1-.57 1.56-1.03l.2-.2L15.59 14H17v-1.41l-6-5.97V6h8v11z"/></svg> Verified Payment History
                             </h2>
                             <span id="history-count-badge" class="px-2 py-0.5 rounded-full text-[10px] font-bold bg-slate-100 text-slate-600">0 Payments</span>
                         </div>
@@ -376,7 +376,7 @@
                     <div class="bg-white rounded-2xl p-6 sm:p-7 border border-slate-100 shadow-md">
                         <div class="flex items-center justify-between mb-6">
                             <h2 class="font-bold text-slate-900 flex items-center gap-2 text-base sm:text-lg">
-                                <span class="material-symbols-outlined material-icons dyn-text">moving</span> Claim Investigation Pipeline
+                                <svg class="w-5 h-5 dyn-text shrink-0" viewBox="0 0 24 24" fill="currentColor"><path d="M19.71 9.71L22 12V6h-6l2.29 2.29-4.17 4.17c-.39.39-1.02.39-1.41 0l-1.17-1.17c-1.17-1.17-3.07-1.17-4.24 0L2 16.59 3.41 18l5.29-5.29c.39-.39 1.02-.39 1.41 0l1.17 1.17c1.17 1.17 3.07 1.17 4.24 0l4.19-4.17z"/></svg> Claim Investigation Pipeline
                             </h2>
                             <span id="current-phase-badge" class="px-3 py-1 rounded-full text-xs font-bold dyn-bg-light dyn-text border dyn-border">
                                 Stage 1 of 5
@@ -394,31 +394,31 @@
                             <div class="relative flex justify-between">
                                 <div class="flex flex-col items-center">
                                     <div id="step-1-dot" class="w-8 h-8 rounded-full bg-slate-200 border-4 border-white flex items-center justify-center relative z-10 transition-colors duration-500 shadow-sm">
-                                        <span class="material-symbols-outlined material-icons text-[14px] text-white hidden" id="step-1-icon">check</span>
+                                        <svg class="w-3.5 h-3.5 text-white hidden shrink-0" id="step-1-icon" viewBox="0 0 24 24" fill="currentColor"><path d="M9 16.17L4.83 12l-1.42 1.41L9 19 21 7l-1.41-1.41z"/></svg>
                                     </div>
                                     <span class="text-[10px] font-bold text-slate-500 mt-2 text-center uppercase tracking-wider">1. Filed</span>
                                 </div>
                                 <div class="flex flex-col items-center">
                                     <div id="step-2-dot" class="w-8 h-8 rounded-full bg-slate-200 border-4 border-white flex items-center justify-center relative z-10 transition-colors duration-500 shadow-sm">
-                                        <span class="material-symbols-outlined material-icons text-[14px] text-white hidden" id="step-2-icon">check</span>
+                                        <svg class="w-3.5 h-3.5 text-white hidden shrink-0" id="step-2-icon" viewBox="0 0 24 24" fill="currentColor"><path d="M9 16.17L4.83 12l-1.42 1.41L9 19 21 7l-1.41-1.41z"/></svg>
                                     </div>
                                     <span class="text-[10px] font-bold text-slate-500 mt-2 text-center uppercase tracking-wider">2. Review</span>
                                 </div>
                                 <div class="flex flex-col items-center">
                                     <div id="step-3-dot" class="w-8 h-8 rounded-full bg-slate-200 border-4 border-white flex items-center justify-center relative z-10 transition-colors duration-500 shadow-sm">
-                                        <span class="material-symbols-outlined material-icons text-[14px] text-white hidden" id="step-3-icon">check</span>
+                                        <svg class="w-3.5 h-3.5 text-white hidden shrink-0" id="step-3-icon" viewBox="0 0 24 24" fill="currentColor"><path d="M9 16.17L4.83 12l-1.42 1.41L9 19 21 7l-1.41-1.41z"/></svg>
                                     </div>
                                     <span class="text-[10px] font-bold text-slate-500 mt-2 text-center uppercase tracking-wider">3. Police Ok</span>
                                 </div>
                                 <div class="flex flex-col items-center">
                                     <div id="step-4-dot" class="w-8 h-8 rounded-full bg-slate-200 border-4 border-white flex items-center justify-center relative z-10 transition-colors duration-500 shadow-sm">
-                                        <span class="material-symbols-outlined material-icons text-[14px] text-white hidden" id="step-4-icon">check</span>
+                                        <svg class="w-3.5 h-3.5 text-white hidden shrink-0" id="step-4-icon" viewBox="0 0 24 24" fill="currentColor"><path d="M9 16.17L4.83 12l-1.42 1.41L9 19 21 7l-1.41-1.41z"/></svg>
                                     </div>
                                     <span class="text-[10px] font-bold text-slate-500 mt-2 text-center uppercase tracking-wider">4. Offer</span>
                                 </div>
                                 <div class="flex flex-col items-center">
                                     <div id="step-5-dot" class="w-8 h-8 rounded-full bg-slate-200 border-4 border-white flex items-center justify-center relative z-10 transition-colors duration-500 shadow-sm">
-                                        <span class="material-symbols-outlined material-icons text-[14px] text-white hidden" id="step-5-icon">check</span>
+                                        <svg class="w-3.5 h-3.5 text-white hidden shrink-0" id="step-5-icon" viewBox="0 0 24 24" fill="currentColor"><path d="M9 16.17L4.83 12l-1.42 1.41L9 19 21 7l-1.41-1.41z"/></svg>
                                     </div>
                                     <span class="text-[10px] font-bold text-slate-500 mt-2 text-center uppercase tracking-wider">5. Settled</span>
                                 </div>
@@ -433,7 +433,7 @@
                     <!-- Forward Report to Insurance Form -->
                     <div class="bg-white rounded-2xl p-6 border border-slate-100 shadow-md">
                         <h2 class="font-bold text-base text-slate-900 mb-2 flex items-center gap-2">
-                            <span class="material-symbols-outlined material-icons dyn-text">send_to_mobile</span> Link & Forward Accident Report
+                            <svg class="w-5 h-5 dyn-text shrink-0" viewBox="0 0 24 24" fill="currentColor"><path d="M17 1.01L7 1c-1.1 0-2 .9-2 2v18c0 1.1.9 2 2 2h10c1.1 0 2-.9 2-2v-4h-2v1H7V6h10v1h2V3c0-1.1-.9-1.99-2-1.99zM22 12l-4-4v3h-5v2h5v3l4-4z"/></svg> Link & Forward Accident Report
                         </h2>
                         <p class="text-xs text-slate-500 mb-4">Attach an official accident report filed under your account to this policy claim.</p>
 
@@ -447,11 +447,11 @@
                                 </div>
                                 <button type="submit" id="submit-claim-btn" class="dyn-bg dyn-hover text-white rounded-xl px-6 py-3 font-bold transition-all text-xs sm:text-sm shrink-0 shadow-md flex items-center justify-center gap-2 cursor-pointer">
                                     Submit Claim
-                                    <span class="material-symbols-outlined material-icons text-[18px]">send</span>
+                                    <svg class="w-[18px] h-[18px] shrink-0" viewBox="0 0 24 24" fill="currentColor"><path d="M2.01 21L23 12 2.01 3 2 10l15 2-15 2z"/></svg>
                                 </button>
                             </div>
                             <div id="claim-success-msg" class="hidden px-4 py-3 rounded-xl text-xs sm:text-sm font-bold bg-green-50 text-green-800 border border-green-200 flex items-center gap-2">
-                                <span class="material-symbols-outlined material-icons text-green-600">check_circle</span>
+                                <svg class="w-5 h-5 text-green-600 shrink-0" viewBox="0 0 24 24" fill="currentColor"><path d="M12 2C6.48 2 2 6.48 2 12s4.48 10 10 10 10-4.48 10-10S17.52 2 12 2zm-2 15l-5-5 1.41-1.41L10 14.17l7.59-7.59L19 8l-9 9z"/></svg>
                                 <span>Claim successfully forwarded to your adjuster! Your claim has advanced to <strong class="text-green-900">Stage 2 (Under Investigation)</strong>.</span>
                             </div>
                         </form>
@@ -461,7 +461,7 @@
                     <div class="bg-white rounded-2xl border border-slate-100 shadow-md overflow-hidden flex flex-col h-[420px]">
                         <div class="bg-slate-50 px-6 py-4 border-b border-slate-100 flex items-center justify-between">
                             <h2 class="font-bold text-slate-900 flex items-center gap-2 text-sm sm:text-base">
-                                <span class="material-symbols-outlined material-icons dyn-text">forum</span> Secure Claims Adjuster Chat
+                                <svg class="w-5 h-5 dyn-text shrink-0" viewBox="0 0 24 24" fill="currentColor"><path d="M21 6h-2v9H6v2c0 .55.45 1 1 1h11l4 4V7c0-.55-.45-1-1-1zm-4 6V3c0-.55-.45-1-1-1H3c-.55 0-1 .45-1 1v14l4-4h10c.55 0 1-.45 1-1z"/></svg> Secure Claims Adjuster Chat
                             </h2>
                             <span class="flex items-center gap-1 text-[11px] font-bold text-slate-500 bg-white px-3 py-1 rounded-full border border-slate-200 shadow-sm">
                                 Policy: <span id="chat-policy-ref" class="font-mono dyn-text font-bold">-</span>
@@ -471,7 +471,7 @@
                         <!-- Chat Messages Container -->
                         <div id="chat-container" class="flex-1 p-6 overflow-y-auto chat-scroll bg-slate-50/50 space-y-3">
                             <div class="text-center text-slate-400 text-xs py-8 font-label">
-                                <span class="material-symbols-outlined material-icons text-3xl text-slate-300 block mb-1">chat</span>
+                                <svg class="w-8 h-8 text-slate-300 block mb-1 shrink-0 mx-auto" viewBox="0 0 24 24" fill="currentColor"><path d="M20 2H4c-1.1 0-1.99.9-1.99 2L2 22l4-4h14c1.1 0 2-.9 2-2V4c0-1.1-.9-2-2-2zM6 9h12v2H6V9zm8 5H6v-2h8v2zm4-6H6V6h12v2z"/></svg>
                                 No messages yet. Send a secure inquiry directly to your claims adjuster below.
                             </div>
                         </div>
@@ -481,7 +481,7 @@
                             <div class="flex items-center gap-2">
                                 <input type="text" id="chat-input" class="flex-1 rounded-full border-slate-200 focus:border-emerald focus:ring-emerald text-xs sm:text-sm py-2.5 px-4 bg-slate-50" placeholder="Ask your adjuster a question about your claim..." required>
                                 <button type="submit" id="chat-submit-btn" class="w-10 h-10 rounded-full dyn-bg text-white flex items-center justify-center dyn-hover transition-colors shadow-md shrink-0 cursor-pointer">
-                                    <span class="material-symbols-outlined material-icons text-[18px]">send</span>
+                                    <svg class="w-[18px] h-[18px] shrink-0" viewBox="0 0 24 24" fill="currentColor"><path d="M2.01 21L23 12 2.01 3 2 10l15 2-15 2z"/></svg>
                                 </button>
                             </div>
                         </form>
@@ -499,7 +499,7 @@
             <div class="flex justify-between items-center mb-4">
                 <h3 class="font-headline font-bold text-lg text-slate-900">Your Registered Policies</h3>
                 <button type="button" onclick="document.getElementById('switch-modal').classList.add('hidden')" class="text-slate-400 hover:text-slate-600">
-                    <span class="material-symbols-outlined material-icons">close</span>
+                    <svg class="w-5 h-5 shrink-0" viewBox="0 0 24 24" fill="currentColor"><path d="M19 6.41L17.59 5 12 10.59 6.41 5 5 6.41 10.59 12 5 17.59 6.41 19 12 13.41 17.59 19 19 17.59 13.41 12z"/></svg>
                 </button>
             </div>
             <p class="text-xs text-slate-500 mb-4">Select an active policy registered to your account:</p>
@@ -636,7 +636,7 @@
                     pillPolicyNum.textContent = policy.policy_number || 'N/A';
                 }
                 if (cardActivePill) {
-                    cardActivePill.innerHTML = '<span class="material-symbols-outlined material-icons text-[13px] text-emerald-300 inline-block align-middle mr-1">lock</span> Verified Active Policy (Assigned)';
+                    cardActivePill.innerHTML = '<svg class="w-5 h-5 text-[13px] text-emerald-300 inline-block align-middle mr-1 shrink-0" viewBox="0 0 24 24" fill="currentColor"><path d="M18 8h-1V6c0-2.76-2.24-5-5-5S7 3.24 7 6v2H6c-1.1 0-2 .9-2 2v10c0 1.1.9 2 2 2h12c1.1 0 2-.9 2-2V10c0-1.1-.9-2-2-2zm-6 9c-1.1 0-2-.9-2-2s.9-2 2-2 2 .9 2 2-.9 2-2 2zm3.1-9H8.9V6c0-1.71 1.39-3.1 3.1-3.1 1.71 0 3.1 1.39 3.1 3.1v2z"/></svg> Verified Active Policy (Assigned)';
                 }
             } else {
                 if (switchPolicyBtn) {
@@ -647,7 +647,7 @@
                     lockedPolicyPill.classList.add('hidden');
                 }
                 if (cardActivePill) {
-                    cardActivePill.innerHTML = '<span class="material-symbols-outlined material-icons text-[13px] text-emerald-300 inline-block align-middle mr-1">verified_user</span> Verified Active Policy';
+                    cardActivePill.innerHTML = '<svg class="w-5 h-5 text-[13px] text-emerald-300 inline-block align-middle mr-1 shrink-0" viewBox="0 0 24 24" fill="currentColor"><path d="M12 1L3 5v6c0 5.55 3.84 10.74 9 12 5.16-1.26 9-6.45 9-12V5l-9-4zm-2 16l-4-4 1.41-1.41L10 14.17l6.59-6.59L18 9l-8 8z"/></svg> Verified Active Policy';
                 }
             }
 
@@ -690,10 +690,10 @@
                 badge.innerHTML = '<span class="inline-block w-1.5 h-1.5 rounded-full bg-amber-500 animate-pulse mr-1"></span> Verification Pending';
             } else if (status === 'approved' || status === 'verified') {
                 badge.className = 'px-2.5 py-0.5 rounded-full text-[10px] font-bold tracking-wide uppercase bg-emerald-50 text-emerald-700 border border-emerald-200';
-                badge.innerHTML = '<span class="material-symbols-outlined material-icons text-[12px] inline align-middle mr-0.5">check_circle</span> Verified';
+                badge.innerHTML = '<svg class="w-3 h-3 inline align-middle mr-0.5 shrink-0" viewBox="0 0 24 24" fill="currentColor"><path d="M12 2C6.48 2 2 6.48 2 12s4.48 10 10 10 10-4.48 10-10S17.52 2 12 2zm-2 15l-5-5 1.41-1.41L10 14.17l7.59-7.59L19 8l-9 9z"/></svg> Verified';
             } else if (status === 'rejected') {
                 badge.className = 'px-2.5 py-0.5 rounded-full text-[10px] font-bold tracking-wide uppercase bg-red-50 text-red-700 border border-red-200';
-                badge.innerHTML = '<span class="material-symbols-outlined material-icons text-[12px] inline align-middle mr-0.5">cancel</span> Declined';
+                badge.innerHTML = '<svg class="w-3 h-3 inline align-middle mr-0.5 shrink-0" viewBox="0 0 24 24" fill="currentColor"><path d="M12 2C6.47 2 2 6.47 2 12s4.47 10 10 10 10-4.47 10-10S17.53 2 12 2zm5 13.59L15.59 17 12 13.41 8.41 17 7 15.59 10.59 12 7 8.41 8.41 7 12 10.59 15.59 7 17 8.41 13.41 12 17 15.59z"/></svg> Declined';
             }
         }
 
@@ -714,7 +714,7 @@
             container.innerHTML = list.map(item => {
                 const amt = typeof item.amount === 'number' ? item.amount : parseFloat(item.amount || 0);
                 const dateStr = item.payment_date || (item.timestamp ? new Date(item.timestamp).toLocaleDateString() : 'Recent');
-                const receiptLink = item.receipt_url ? `<a href="${item.receipt_url}" target="_blank" rel="noopener noreferrer" class="text-[11px] font-bold text-blue-600 hover:underline flex items-center gap-0.5"><span class="material-symbols-outlined material-icons text-[13px]">visibility</span> View Receipt</a>` : '';
+                const receiptLink = item.receipt_url ? `<a href="${item.receipt_url}" target="_blank" rel="noopener noreferrer" class="text-[11px] font-bold text-blue-600 hover:underline flex items-center gap-0.5"><svg class="w-5 h-5 text-[13px] shrink-0" viewBox="0 0 24 24" fill="currentColor"><path d="M12 4.5C7 4.5 2.73 7.61 1 12c1.73 4.39 6 7.5 11 7.5s9.27-3.11 11-7.5c-1.73-4.39-6-7.5-11-7.5zM12 17c-2.76 0-5-2.24-5-5s2.24-5 5-5 5 2.24 5 5-2.24 5-5 5zm0-8c-1.66 0-3 1.34-3 3s1.34 3 3 3 3-1.34 3-3-1.34-3-3-3z"/></svg> View Receipt</a>` : '';
                 return `
                     <div class="p-3 bg-slate-50 rounded-xl border border-slate-200 flex items-center justify-between">
                         <div>
@@ -798,7 +798,7 @@
                 const reference = document.getElementById('receipt-ref-input').value;
 
                 submitReceiptBtn.disabled = true;
-                submitReceiptBtn.innerHTML = '<span class="material-symbols-outlined material-icons text-[18px] animate-spin">autorenew</span> Uploading Proof...';
+                submitReceiptBtn.innerHTML = '<svg class="w-[18px] h-[18px] animate-spin shrink-0" viewBox="0 0 24 24" fill="currentColor"><path d="M12 6v3l4-4-4-4v3c-4.42 0-8 3.58-8 8 0 1.57.46 3.03 1.24 4.26L6.7 14.8c-.45-.83-.7-1.79-.7-2.8 0-3.31 2.69-6 6-6zm6.76 1.74L17.3 9.2c.44.84.7 1.79.7 2.8 0 3.31-2.69 6-6 6v-3l-4 4 4 4v-3c4.42 0 8-3.58 8-8 0-1.57-.46-3.03-1.24-4.26z"/></svg> Uploading Proof...';
                 receiptFeedback.classList.add('hidden');
 
                 try {
@@ -853,7 +853,7 @@
                     receiptFeedback.classList.remove('hidden');
                 } finally {
                     submitReceiptBtn.disabled = false;
-                    submitReceiptBtn.innerHTML = '<span class="material-symbols-outlined material-icons text-[18px]">cloud_upload</span> Submit Receipt For Verification';
+                    submitReceiptBtn.innerHTML = '<svg class="w-[18px] h-[18px] shrink-0" viewBox="0 0 24 24" fill="currentColor"><path d="M19.35 10.04C18.67 6.59 15.64 4 12 4 9.11 4 6.6 5.64 5.35 8.04 2.34 8.36 0 10.91 0 14c0 3.31 2.69 6 6 6h13c2.76 0 5-2.24 5-5 0-2.64-2.05-4.78-4.65-4.96zM14 13v4h-4v-4H7l5-5 5 5h-3z"/></svg> Submit Receipt For Verification';
                 }
             });
         }
@@ -902,7 +902,7 @@
                     if (!isBackgroundPoll) {
                         container.innerHTML = `
                             <div class="text-center text-slate-400 text-xs py-8 font-label">
-                                <span class="material-symbols-outlined material-icons text-3xl text-slate-300 block mb-1">chat</span>
+                                <svg class="w-8 h-8 text-slate-300 block mb-1 shrink-0 mx-auto" viewBox="0 0 24 24" fill="currentColor"><path d="M20 2H4c-1.1 0-1.99.9-1.99 2L2 22l4-4h14c1.1 0 2-.9 2-2V4c0-1.1-.9-2-2-2zM6 9h12v2H6V9zm8 5H6v-2h8v2zm4-6H6V6h12v2z"/></svg>
                                 No messages yet. Send a secure inquiry directly to your claims adjuster below.
                             </div>
                         `;
@@ -933,7 +933,7 @@
                             <div class="flex gap-2 max-w-[85%] mr-auto justify-start">
                                 <div class="bg-white text-slate-800 border border-slate-200 rounded-2xl rounded-tl-none p-3 shadow-sm text-xs leading-relaxed">
                                     <p class="font-bold text-[10px] text-blue-600 mb-1 flex items-center gap-1">
-                                        <span class="material-symbols-outlined material-icons text-[12px]">support_agent</span>
+                                        <svg class="w-3 h-3 shrink-0" viewBox="0 0 24 24" fill="currentColor"><path d="M21 12.22C21 6.73 16.74 3 12 3c-4.69 0-9 3.65-9 9.28-.6.34-1 .98-1 1.72v2c0 1.1.9 2 2 2h1v-6.1c0-3.87 3.13-7 7-7s7 3.13 7 7V19h-8v2h8c1.1 0 2-.9 2-2v-1.22c.59-.31 1-.92 1-1.64v-2.3c0-.7-.41-1.31-1-1.62zM9 13m-1 0a1 1 0 1 0 2 0 1 1 0 1 0-2 0zm6 0m-1 0a1 1 0 1 0 2 0 1 1 0 1 0-2 0z"/></svg>
                                         ${isAgent ? 'Claims Adjuster (' + (m.company || currentPolicy.company || 'Agent') + ')' : (m.sender_email || 'Adjuster')}
                                     </p>
                                     <p>${m.message}</p>
@@ -951,7 +951,7 @@
                 if (!isBackgroundPoll) {
                     container.innerHTML = `
                         <div class="text-center text-slate-400 text-xs py-8 font-label">
-                            <span class="material-symbols-outlined material-icons text-3xl text-slate-300 block mb-1">chat</span>
+                            <svg class="w-8 h-8 text-slate-300 block mb-1 shrink-0 mx-auto" viewBox="0 0 24 24" fill="currentColor"><path d="M20 2H4c-1.1 0-1.99.9-1.99 2L2 22l4-4h14c1.1 0 2-.9 2-2V4c0-1.1-.9-2-2-2zM6 9h12v2H6V9zm8 5H6v-2h8v2zm4-6H6V6h12v2z"/></svg>
                             No previous messages. Start a conversation with your agent below.
                         </div>
                     `;
@@ -1002,7 +1002,7 @@
             }
 
             btn.disabled = true;
-            btn.innerHTML = '<span class="material-symbols-outlined material-icons animate-spin text-[16px]">autorenew</span> Submitting...';
+            btn.innerHTML = '<svg class="w-4 h-4 animate-spin shrink-0" viewBox="0 0 24 24" fill="currentColor"><path d="M12 6v3l4-4-4-4v3c-4.42 0-8 3.58-8 8 0 1.57.46 3.03 1.24 4.26L6.7 14.8c-.45-.83-.7-1.79-.7-2.8 0-3.31 2.69-6 6-6zm6.76 1.74L17.3 9.2c.44.84.7 1.79.7 2.8 0 3.31-2.69 6-6 6v-3l-4 4 4 4v-3c4.42 0 8-3.58 8-8 0-1.57-.46-3.03-1.24-4.26z"/></svg> Submitting...';
 
             try {
                 const response = await apiFetch('https://ja-accident-report-backend.onrender.com/api/insurance/submit_claim', {
@@ -1018,12 +1018,12 @@
 
                 msgBox.classList.remove('hidden');
                 updateProgressUI(2);
-                btn.innerHTML = 'Submitted <span class="material-symbols-outlined material-icons text-[16px]">check</span>';
+                btn.innerHTML = 'Submitted <svg class="w-4 h-4 shrink-0" viewBox="0 0 24 24" fill="currentColor"><path d="M9 16.17L4.83 12l-1.42 1.41L9 19 21 7l-1.41-1.41z"/></svg>';
                 btn.classList.add('opacity-75');
             } catch (err) {
                 alert("Submission error: " + err.message);
                 btn.disabled = false;
-                btn.innerHTML = 'Submit Claim <span class="material-symbols-outlined material-icons text-[18px]">send</span>';
+                btn.innerHTML = 'Submit Claim <svg class="w-[18px] h-[18px] shrink-0" viewBox="0 0 24 24" fill="currentColor"><path d="M2.01 21L23 12 2.01 3 2 10l15 2-15 2z"/></svg>';
             }
         });
 
@@ -1036,7 +1036,7 @@
             errorText.classList.add('hidden');
 
             accessBtn.disabled = true;
-            accessBtn.innerHTML = '<span class="material-symbols-outlined material-icons animate-spin text-sm">autorenew</span> Verifying Policy...';
+            accessBtn.innerHTML = '<svg class="w-4 h-4 animate-spin shrink-0" viewBox="0 0 24 24" fill="currentColor"><path d="M12 6v3l4-4-4-4v3c-4.42 0-8 3.58-8 8 0 1.57.46 3.03 1.24 4.26L6.7 14.8c-.45-.83-.7-1.79-.7-2.8 0-3.31 2.69-6 6-6zm6.76 1.74L17.3 9.2c.44.84.7 1.79.7 2.8 0 3.31-2.69 6-6 6v-3l-4 4 4 4v-3c4.42 0 8-3.58 8-8 0-1.57-.46-3.03-1.24-4.26z"/></svg> Verifying Policy...';
 
             try {
                 const response = await apiFetch('https://ja-accident-report-backend.onrender.com/api/insurance/login', {
@@ -1056,7 +1056,7 @@
                 errorText.classList.remove('hidden');
             } finally {
                 accessBtn.disabled = false;
-                accessBtn.innerHTML = '<span>Access Policy Dashboard</span> <span class="material-symbols-outlined material-icons text-sm">arrow_forward</span>';
+                accessBtn.innerHTML = '<span>Access Policy Dashboard</span> <svg class="w-4 h-4 shrink-0" viewBox="0 0 24 24" fill="currentColor"><path d="M12 4l-1.41 1.41L16.17 11H4v2h12.17l-5.58 5.59L12 20l8-8z"/></svg>';
             }
         });
 
@@ -1075,7 +1075,7 @@
                             <p class="font-bold text-sm text-slate-900">${p.company}</p>
                             <p class="font-mono text-xs text-slate-500">${p.policy_number}</p>
                         </div>
-                        <span class="material-symbols-outlined material-icons text-blue-600">arrow_forward</span>
+                        <svg class="w-5 h-5 text-blue-600 shrink-0" viewBox="0 0 24 24" fill="currentColor"><path d="M12 4l-1.41 1.41L16.17 11H4v2h12.17l-5.58 5.59L12 20l8-8z"/></svg>
                     </button>
                 `).join('');
                 modal.classList.remove('hidden');
@@ -1141,7 +1141,7 @@
 
                     if (agentCompany) {
                         document.getElementById('agent-boundary-badge').textContent = `${agentCompany} Agent Portal Scoped`;
-                        document.getElementById('agent-boundary-btn').innerHTML = `<span class="material-symbols-outlined material-icons text-sm">health_and_safety</span> Open ${agentCompany} Claims Console`;
+                        document.getElementById('agent-boundary-btn').innerHTML = `<svg class="w-4 h-4 shrink-0" viewBox="0 0 24 24" fill="currentColor"><path d="M10.5 13H8v-3h2.5V7.5h3V10H16v3h-2.5v2.5h-3V13zM12 2L4 5v6.09c0 5.05 3.41 9.76 8 10.91 4.59-1.15 8-5.86 8-10.91V5l-8-3z"/></svg> Open ${agentCompany} Claims Console`;
                         document.getElementById('agent-boundary-desc').innerHTML = `
                             You are currently logged in under <strong>${user.email}</strong> as an authorized claims agent for <strong>${agentCompany}</strong>.<br><br>
                             This civilian interface strictly scopes to personal policies owned by your authenticated ID. Competitor policies and mock portfolios are strictly restricted.
